@@ -9,7 +9,7 @@
     "api-keys",
     "tokens"
   ],
-  "license": "GPL-3.0-or-later",
+  "license": "AGPL-3.0-or-later",
   "authors": [
     {
       "name": "Baconfy"
