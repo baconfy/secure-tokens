@@ -1,4 +1,12 @@
-# Secure Tokens
+<p align="center">
+    <img src="https://raw.githubusercontent.com/baconfy/secure-tokens/main/docs/presentation.jpg" width="100%" alt="Secure Tokens">
+</p>
+
+[![Tests](https://github.com/baconfy/secure-tokens/actions/workflows/tests.yml/badge.svg)](https://github.com/baconfy/secure-tokens/actions/workflows/tests.yml)
+[![Latest Version](https://img.shields.io/packagist/v/baconfy/secure-tokens.svg)](https://packagist.org/packages/baconfy/secure-tokens)
+[![License](https://img.shields.io/packagist/l/baconfy/secure-tokens.svg)](https://packagist.org/packages/baconfy/secure-tokens)
+[![Total Downloads](https://img.shields.io/packagist/dt/baconfy/secure-tokens.svg)](https://packagist.org/packages/baconfy/secure-tokens)
+[![PHP Version](https://img.shields.io/packagist/php-v/baconfy/secure-tokens.svg)](https://packagist.org/packages/baconfy/secure-tokens)
 
 [![Tests](https://github.com/baconfy/secure-tokens/actions/workflows/tests.yml/badge.svg)](https://github.com/baconfy/secure-tokens/actions/workflows/tests.yml)
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/baconfy/secure-tokens.svg)](https://packagist.org/packages/baconfy/secure-tokens)
