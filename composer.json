@@ -1,0 +1,60 @@
+{
+  "name": "baconfy/secure-tokens",
+  "description": "Laravel package for API authentication using Ed25519 asymmetric cryptography",
+  "keywords": [
+    "laravel",
+    "api",
+    "authentication",
+    "ed25519",
+    "api-keys",
+    "tokens"
+  ],
+  "license": "GPL-3.0-or-later",
+  "authors": [
+    {
+      "name": "Baconfy"
+    }
+  ],
+  "require": {
+    "php": "^8.2",
+    "illuminate/contracts": "^11.0|^12.0|^13.0",
+    "illuminate/database": "^11.0|^12.0|^13.0",
+    "illuminate/support": "^11.0|^12.0|^13.0",
+    "ext-sodium": "*"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^9.0|^10.0",
+    "pestphp/pest": "^3.0",
+    "pestphp/pest-plugin-laravel": "^3.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Baconfy\\ApiKeys\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Baconfy\\ApiKeys\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Baconfy\\ApiKeys\\ApiKeysServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  },
+  "scripts": {
+    "test": [
+      "vendor/bin/pest --stop-on-failure"
+    ]
+  }
+}
