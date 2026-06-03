@@ -8,9 +8,6 @@
 [![Total Downloads](https://img.shields.io/packagist/dt/baconfy/secure-tokens.svg)](https://packagist.org/packages/baconfy/secure-tokens)
 [![PHP Version](https://img.shields.io/packagist/php-v/baconfy/secure-tokens.svg)](https://packagist.org/packages/baconfy/secure-tokens)
 
-[![Tests](https://github.com/baconfy/secure-tokens/actions/workflows/tests.yml/badge.svg)](https://github.com/baconfy/secure-tokens/actions/workflows/tests.yml)
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/baconfy/secure-tokens.svg)](https://packagist.org/packages/baconfy/secure-tokens)
-
 API key authentication for Laravel using **Ed25519 asymmetric cryptography**. A secure alternative to Sanctum with clean token formats and optional request signing.
 
 ## Table of Contents
